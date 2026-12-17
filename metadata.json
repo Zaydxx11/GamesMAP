@@ -1,0 +1,6 @@
+{
+  "name": "GAMEVERSE MAPS",
+  "description": "Real-world GPS navigation app with 8 interactive gaming universe map themes, turn-by-turn voice guidance, and offline maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
